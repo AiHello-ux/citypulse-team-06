@@ -5,6 +5,13 @@ Project Overview
 ----------------
 Group: 6
 
+Team Members
+-------------
+* **Melvin** (`AU25UG034`)
+* **Aryan** (`AU25UG006`)
+* **Naidile** (`AU25UG038`)
+* **Gokul** (`AU25UG017`)
+
 City Pulse POS is a Python and Pandas data-cleaning and store-analytics project for a multi-city retail business. The source file contains 1,235 point-of-sale receipt records from 2025 across Mumbai, Pune, Bengaluru, Delhi and Hyderabad.
 
 The purpose of the project is to turn inconsistent register receipt exports into a reliable dataset and produce business reports about store sales, departments, checkout registers, receipt status, checkout speed, promotions and payment methods.
