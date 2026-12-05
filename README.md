@@ -3,16 +3,6 @@
 **In-Store Checkout and Terminal Analytics**
 
 ## Project Overview
-
-Group: 6
-
-## Team Members
-
-- **Melvin** (`AU25UG034`)
-- **Aryan** (`AU25UG006`)
-- **Naidile** (`AU25UG038`)
-- **Gokul** (`AU25UG017`)
-
 City Pulse POS is a Python and Pandas data-cleaning and store-analytics project for a multi-city retail business. The source file contains 1,235 point-of-sale receipt records from 2025 across Mumbai, Pune, Bengaluru, Delhi and Hyderabad.
 
 The purpose of the project is to turn inconsistent register receipt exports into a reliable dataset and produce business reports about store sales, departments, checkout registers, receipt status, checkout speed, promotions and payment methods.
@@ -21,6 +11,15 @@ This project follows the required two-script workflow:
 
 1. `scripts/clean.py` reads the original records, validates and standardizes the data, creates sales fields and exports the cleaned dataset.
 2. `scripts/analysis.py` reads the cleaned dataset, calculates the ten required analyses, prints the tables and exports a combined KPI summary.
+
+
+## Team Members
+
+- **Melvin** (`AU25UG034`)--owner
+- **Aryan** (`AU25UG006`)
+- **Naidile** (`AU25UG038`)
+- **Gokul** (`AU25UG017`)
+
 
 ## Project Structure
 
@@ -99,6 +98,23 @@ The cleaning script implements the ten objectives in the capstone instructions.
 9. `Cashier_Rating` values below 1.0 or above 5.0 are treated as missing. Missing ratings are imputed using the median rating for the same `Department`, rounded to one decimal place. The overall rating median is used as a fallback if needed.
 10. `Gross_Sales`, `Net_Sales`, `Txn_Month` and `Txn_DayOfWeek` are derived. The script checks that the final dataset has no missing cells and no duplicate receipt identifiers before exporting it.
 
+## Cleaning Script Functions (`scripts/clean.py`)
+
+Melvin authored all 12 functions in `scripts/clean.py` (`pathlib`, `numpy`, and `pandas` imports) to execute the cleaning pipeline from `data/raw_data.csv` to `data/cleaned_pos_data.csv`:
+
+1. `deduplicate_receipts(df)`: Removes exact duplicate rows using `drop_duplicates()`, strips whitespace on `Receipt_ID`, removes duplicate `Receipt_ID` values while keeping the first occurrence, and returns `(df, after_exact, after_id)`.
+2. `standardize_whitespace_and_text(df)`: Strips leading and trailing spaces across all text columns (`select_dtypes`), converts `Shift_Name`, `Department`, and `Receipt_Status` to title case, and standardizes `Tender_Type` (filling missing values with `Unknown` and mapping abbreviations such as `cc`, `dc`, and `wallet`).
+3. `normalize_store_cities(df)`: Trims and lowercases `Store_City`, then maps variants (`mumabi`, `bangalore`, `new delhi`, `hyd`) to canonical city names via `map()`.
+4. `parse_transaction_dates(df)`: Parses `Txn_Date` with `pd.to_datetime(..., format='mixed', dayfirst=True, errors='coerce')`, drops invalid `NaT` rows with `dropna()`, and returns `(df, len(df))`.
+5. `sanitize_numeric_strings(df)`: Converts `Units_Sold` words (`two`, `three`) to numbers, strips `$` and `,` from `Unit_Price`, removes the ` sec` suffix from `Checkout_Seconds`, and converts all three columns using `pd.to_numeric(..., errors='coerce')`.
+6. `clean_promo_value(val)`: Helper function that converts missing or empty values to `0.0`, converts percentage strings and whole numbers (`>= 1.0`) to decimals, resets values outside `[0.0, 0.80]` to `0.0`, and rounds to 4 decimal places.
+7. `normalize_promo_discounts(df)`: Applies `clean_promo_value` across every row in `Promo_Discount` using `apply()`.
+8. `apply_domain_imputation(df)`: Derives missing `Store_Region` from `Store_City` (`West`, `South`, `North`), fills missing `Register_ID` with `MOBILE-POS` and `Shift_Name` with `Afternoon`, marks `Unit_Price <= 0` as `NaN`, and imputes missing prices using the `Item_SKU` median rounded to 2 decimal places.
+9. `filter_units_and_checkout_outliers(df)`: Keeps only rows with `0 < Units_Sold <= 100` (cast to `int`), converts negative `Checkout_Seconds` to `NaN`, imputes missing checkout times with the rounded median cast to `int`, and returns `(df, len(df))`.
+10. `validate_and_impute_ratings(df)`: Marks `Cashier_Rating` values outside `1.0–5.0` as `NaN` and fills them using the `Department` median rounded to 1 decimal place.
+11. `engineer_features_and_export(df, initial_rows, after_exact, after_id, after_date, after_units)`: Computes `Gross_Sales`, `Net_Sales`, `Txn_Month`, and `Txn_DayOfWeek`, verifies `remaining_nulls == 0` with an `assert`, sorts by `Txn_Date` and `Receipt_ID`, exports `data/cleaned_pos_data.csv`, and prints the row audit summary.
+12. `main()`: Entry point that reads `data/raw_data.csv`, records `initial_rows`, passes the DataFrame sequentially through functions 1–10, and calls `engineer_features_and_export(...)`.
+
 ## Feature Calculations
 
 - `Gross_Sales` = `Units_Sold` multiplied by `Unit_Price`.
@@ -139,11 +155,13 @@ For analyses 1 through 6, 9 and 10, sales metrics are based on Settled receipts.
 
 ## Command-Line Usage
 
-Run the cleaning script first:
+Run the cleaning script first from the project root (after activating your virtual environment):
 
 ```bash
 python scripts/clean.py
 ```
+
+This reads `data/raw_data.csv`, runs all cleaning and feature-engineering steps in `main()`, prints the row audit summary to the terminal, and writes the cleaned dataset to `data/cleaned_pos_data.csv`.
 
 Run analysis for all five cities:
 
