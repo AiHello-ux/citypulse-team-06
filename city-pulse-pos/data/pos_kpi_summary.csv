@@ -1,0 +1,274 @@
+Analysis,Metric,Dimension,Category,Value
+Executive POS Topline KPIs,Total Settled Receipts,Overall,ALL,914.0
+Executive POS Topline KPIs,Total Units Sold,Overall,ALL,2411.0
+Executive POS Topline KPIs,Gross Sales,Overall,ALL,318612.905
+Executive POS Topline KPIs,Total Promo Discount,Overall,ALL,23313.28600000008
+Executive POS Topline KPIs,Net Sales,Overall,ALL,295299.61899999995
+Executive POS Topline KPIs,Average Basket Value (ABV),Overall,ALL,323.0849223194748
+City and Region Sales Leaderboard,Receipt_Count,South,Bengaluru,225.0
+City and Region Sales Leaderboard,Net_Sales,South,Bengaluru,80001.145
+City and Region Sales Leaderboard,ABV,South,Bengaluru,355.56064444444445
+City and Region Sales Leaderboard,Sales_Share_Pct,South,Bengaluru,27.0915164980284
+City and Region Sales Leaderboard,Receipt_Count,West,Mumbai,258.0
+City and Region Sales Leaderboard,Net_Sales,West,Mumbai,76812.07
+City and Region Sales Leaderboard,ABV,West,Mumbai,297.7212015503876
+City and Region Sales Leaderboard,Sales_Share_Pct,West,Mumbai,26.011570980049253
+City and Region Sales Leaderboard,Receipt_Count,North,Delhi,170.0
+City and Region Sales Leaderboard,Net_Sales,North,Delhi,59245.0385
+City and Region Sales Leaderboard,ABV,North,Delhi,348.50022647058825
+City and Region Sales Leaderboard,Sales_Share_Pct,North,Delhi,20.062687077154678
+City and Region Sales Leaderboard,Receipt_Count,West,Pune,158.0
+City and Region Sales Leaderboard,Net_Sales,West,Pune,49349.87
+City and Region Sales Leaderboard,ABV,West,Pune,312.3409493670886
+City and Region Sales Leaderboard,Sales_Share_Pct,West,Pune,16.711796028426303
+City and Region Sales Leaderboard,Receipt_Count,South,Hyderabad,103.0
+City and Region Sales Leaderboard,Net_Sales,South,Hyderabad,29891.4955
+City and Region Sales Leaderboard,ABV,South,Hyderabad,290.2086941747573
+City and Region Sales Leaderboard,Sales_Share_Pct,South,Hyderabad,10.122429416341374
+Department Performance,Net_Sales,Electronics,Electronics,174354.8265
+Department Performance,Units_Sold,Electronics,Electronics,480.0
+Department Performance,Average_Promo_Discount_Pct,Electronics,Electronics,7.604166666666666
+Department Performance,Net_Sales,Home Goods,Home Goods,60193.8895
+Department Performance,Units_Sold,Home Goods,Home Goods,473.0
+Department Performance,Average_Promo_Discount_Pct,Home Goods,Home Goods,6.128048780487806
+Department Performance,Net_Sales,Apparel,Apparel,39811.813
+Department Performance,Units_Sold,Apparel,Apparel,618.0
+Department Performance,Average_Promo_Discount_Pct,Apparel,Apparel,7.00854700854701
+Department Performance,Net_Sales,Personal Care,Personal Care,13368.361
+Department Performance,Units_Sold,Personal Care,Personal Care,423.0
+Department Performance,Average_Promo_Discount_Pct,Personal Care,Personal Care,7.22560975609756
+Department Performance,Net_Sales,Fresh Produce,Fresh Produce,7570.729
+Department Performance,Units_Sold,Fresh Produce,Fresh Produce,417.0
+Department Performance,Average_Promo_Discount_Pct,Fresh Produce,Fresh Produce,7.21875
+Top 5 SKU Performance,Net_Sales,POS-EL-102,POS-EL-102,89173.644
+Top 5 SKU Performance,Units_Sold,POS-EL-102,POS-EL-102,112.0
+Top 5 SKU Performance,Net_Sales,POS-EL-101,POS-EL-101,44083.879
+Top 5 SKU Performance,Units_Sold,POS-EL-101,POS-EL-101,117.0
+Top 5 SKU Performance,Net_Sales,POS-HG-403,POS-HG-403,31497.9095
+Top 5 SKU Performance,Units_Sold,POS-HG-403,POS-HG-403,173.0
+Top 5 SKU Performance,Net_Sales,POS-EL-104,POS-EL-104,28319.7245
+Top 5 SKU Performance,Units_Sold,POS-EL-104,POS-EL-104,130.0
+Top 5 SKU Performance,Net_Sales,POS-HG-401,POS-HG-401,20190.31
+Top 5 SKU Performance,Units_Sold,POS-HG-401,POS-HG-401,163.0
+Monthly POS Sales Trend,Net_Sales,2025-01,2025-01,18256.537
+Monthly POS Sales Trend,Receipt_Count,2025-01,2025-01,84.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-01,2025-01,
+Monthly POS Sales Trend,Net_Sales,2025-02,2025-02,23169.066
+Monthly POS Sales Trend,Receipt_Count,2025-02,2025-02,81.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-02,2025-02,26.908328781082623
+Monthly POS Sales Trend,Net_Sales,2025-03,2025-03,28505.224
+Monthly POS Sales Trend,Receipt_Count,2025-03,2025-03,64.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-03,2025-03,23.031390216593106
+Monthly POS Sales Trend,Net_Sales,2025-04,2025-04,33251.820999999996
+Monthly POS Sales Trend,Receipt_Count,2025-04,2025-04,86.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-04,2025-04,16.651674093141654
+Monthly POS Sales Trend,Net_Sales,2025-05,2025-05,26036.478
+Monthly POS Sales Trend,Receipt_Count,2025-05,2025-05,73.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-05,2025-05,-21.699091306909168
+Monthly POS Sales Trend,Net_Sales,2025-06,2025-06,29488.186999999998
+Monthly POS Sales Trend,Receipt_Count,2025-06,2025-06,76.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-06,2025-06,13.257203988957333
+Monthly POS Sales Trend,Net_Sales,2025-07,2025-07,15779.151
+Monthly POS Sales Trend,Receipt_Count,2025-07,2025-07,81.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-07,2025-07,-46.489924931634484
+Monthly POS Sales Trend,Net_Sales,2025-08,2025-08,23379.305
+Monthly POS Sales Trend,Receipt_Count,2025-08,2025-08,69.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-08,2025-08,48.1657980204385
+Monthly POS Sales Trend,Net_Sales,2025-09,2025-09,26269.363999999998
+Monthly POS Sales Trend,Receipt_Count,2025-09,2025-09,72.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-09,2025-09,12.361612118067654
+Monthly POS Sales Trend,Net_Sales,2025-10,2025-10,19406.181
+Monthly POS Sales Trend,Receipt_Count,2025-10,2025-10,76.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-10,2025-10,-26.126186381977114
+Monthly POS Sales Trend,Net_Sales,2025-11,2025-11,21222.71
+Monthly POS Sales Trend,Receipt_Count,2025-11,2025-11,72.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-11,2025-11,9.360569191846647
+Monthly POS Sales Trend,Net_Sales,2025-12,2025-12,30535.595
+Monthly POS Sales Trend,Receipt_Count,2025-12,2025-12,80.0
+Monthly POS Sales Trend,MoM_Growth_Pct,2025-12,2025-12,43.881695598724214
+Day of Week Performance,Net_Sales,Monday,Monday,36437.074
+Day of Week Performance,Receipt_Count,Monday,Monday,123.0
+Day of Week Performance,ABV,Monday,Monday,296.23637398373984
+Day of Week Performance,Net_Sales,Tuesday,Tuesday,43282.529
+Day of Week Performance,Receipt_Count,Tuesday,Tuesday,128.0
+Day of Week Performance,ABV,Tuesday,Tuesday,338.1447578125
+Day of Week Performance,Net_Sales,Wednesday,Wednesday,37893.719000000005
+Day of Week Performance,Receipt_Count,Wednesday,Wednesday,125.0
+Day of Week Performance,ABV,Wednesday,Wednesday,303.14975200000003
+Day of Week Performance,Net_Sales,Thursday,Thursday,46126.598
+Day of Week Performance,Receipt_Count,Thursday,Thursday,146.0
+Day of Week Performance,ABV,Thursday,Thursday,315.935602739726
+Day of Week Performance,Net_Sales,Friday,Friday,39071.3765
+Day of Week Performance,Receipt_Count,Friday,Friday,120.0
+Day of Week Performance,ABV,Friday,Friday,325.5948041666667
+Day of Week Performance,Net_Sales,Saturday,Saturday,51830.796
+Day of Week Performance,Receipt_Count,Saturday,Saturday,137.0
+Day of Week Performance,ABV,Saturday,Saturday,378.3269781021898
+Day of Week Performance,Net_Sales,Sunday,Sunday,40657.5265
+Day of Week Performance,Receipt_Count,Sunday,Sunday,135.0
+Day of Week Performance,ABV,Sunday,Sunday,301.16686296296297
+Shift Performance,Net_Sales,Morning,Morning,64550.4565
+Shift Performance,Receipt_Count,Morning,Morning,186.0
+Shift Performance,ABV,Morning,Morning,347.04546505376345
+Shift Performance,Net_Sales,Afternoon,Afternoon,87973.651
+Shift Performance,Receipt_Count,Afternoon,Afternoon,281.0
+Shift Performance,ABV,Afternoon,Afternoon,313.07349110320285
+Shift Performance,Net_Sales,Evening,Evening,94461.5925
+Shift Performance,Receipt_Count,Evening,Evening,281.0
+Shift Performance,ABV,Evening,Evening,336.1622508896797
+Shift Performance,Net_Sales,Weekend-Peak,Weekend-Peak,48313.919
+Shift Performance,Receipt_Count,Weekend-Peak,Weekend-Peak,166.0
+Shift Performance,ABV,Weekend-Peak,Weekend-Peak,291.0477048192771
+Register Utilization,Settled_Receipts,POS-01,POS-01,110.0
+Register Utilization,Net_Sales,POS-01,POS-01,34302.723
+Register Utilization,Median_Checkout_Seconds,POS-01,POS-01,50.0
+Register Utilization,Settled_Receipts,POS-02,POS-02,94.0
+Register Utilization,Net_Sales,POS-02,POS-02,30106.312
+Register Utilization,Median_Checkout_Seconds,POS-02,POS-02,50.0
+Register Utilization,Settled_Receipts,POS-03,POS-03,95.0
+Register Utilization,Net_Sales,POS-03,POS-03,30192.795000000002
+Register Utilization,Median_Checkout_Seconds,POS-03,POS-03,50.0
+Register Utilization,Settled_Receipts,POS-04,POS-04,112.0
+Register Utilization,Net_Sales,POS-04,POS-04,30437.997
+Register Utilization,Median_Checkout_Seconds,POS-04,POS-04,50.0
+Register Utilization,Settled_Receipts,POS-05,POS-05,113.0
+Register Utilization,Net_Sales,POS-05,POS-05,34805.3405
+Register Utilization,Median_Checkout_Seconds,POS-05,POS-05,50.0
+Register Utilization,Settled_Receipts,POS-06,POS-06,115.0
+Register Utilization,Net_Sales,POS-06,POS-06,42920.5915
+Register Utilization,Median_Checkout_Seconds,POS-06,POS-06,50.0
+Register Utilization,Settled_Receipts,POS-07,POS-07,110.0
+Register Utilization,Net_Sales,POS-07,POS-07,30711.7585
+Register Utilization,Median_Checkout_Seconds,POS-07,POS-07,50.0
+Register Utilization,Settled_Receipts,POS-08,POS-08,116.0
+Register Utilization,Net_Sales,POS-08,POS-08,37723.568
+Register Utilization,Median_Checkout_Seconds,POS-08,POS-08,50.0
+Register Utilization,Settled_Receipts,MOBILE-POS,MOBILE-POS,49.0
+Register Utilization,Net_Sales,MOBILE-POS,MOBILE-POS,24098.5335
+Register Utilization,Median_Checkout_Seconds,MOBILE-POS,MOBILE-POS,50.0
+Receipt Status Breakdown,Receipt_Count,Settled,Settled,914.0
+Receipt Status Breakdown,Share_Pct,Settled,Settled,81.68007149240393
+Receipt Status Breakdown,Receipt_Count,Refunded,Refunded,106.0
+Receipt Status Breakdown,Share_Pct,Refunded,Refunded,9.472743521000893
+Receipt Status Breakdown,Receipt_Count,Voided,Voided,55.0
+Receipt Status Breakdown,Share_Pct,Voided,Voided,4.915102770330653
+Receipt Status Breakdown,Receipt_Count,Hold,Hold,44.0
+Receipt Status Breakdown,Share_Pct,Hold,Hold,3.932082216264522
+Department Receipt Status Share,Share_Pct,Apparel,Settled,85.71428571428571
+Department Receipt Status Count,Receipt_Count,Apparel,Settled,234.0
+Department Receipt Status Share,Share_Pct,Apparel,Refunded,8.058608058608058
+Department Receipt Status Count,Receipt_Count,Apparel,Refunded,22.0
+Department Receipt Status Share,Share_Pct,Apparel,Voided,4.395604395604396
+Department Receipt Status Count,Receipt_Count,Apparel,Voided,12.0
+Department Receipt Status Share,Share_Pct,Apparel,Hold,1.8315018315018317
+Department Receipt Status Count,Receipt_Count,Apparel,Hold,5.0
+Department Receipt Status Share,Share_Pct,Electronics,Settled,77.41935483870968
+Department Receipt Status Count,Receipt_Count,Electronics,Settled,192.0
+Department Receipt Status Share,Share_Pct,Electronics,Refunded,10.483870967741936
+Department Receipt Status Count,Receipt_Count,Electronics,Refunded,26.0
+Department Receipt Status Share,Share_Pct,Electronics,Voided,7.661290322580645
+Department Receipt Status Count,Receipt_Count,Electronics,Voided,19.0
+Department Receipt Status Share,Share_Pct,Electronics,Hold,4.435483870967742
+Department Receipt Status Count,Receipt_Count,Electronics,Hold,11.0
+Department Receipt Status Share,Share_Pct,Fresh Produce,Settled,79.60199004975125
+Department Receipt Status Count,Receipt_Count,Fresh Produce,Settled,160.0
+Department Receipt Status Share,Share_Pct,Fresh Produce,Refunded,10.44776119402985
+Department Receipt Status Count,Receipt_Count,Fresh Produce,Refunded,21.0
+Department Receipt Status Share,Share_Pct,Fresh Produce,Voided,3.9800995024875623
+Department Receipt Status Count,Receipt_Count,Fresh Produce,Voided,8.0
+Department Receipt Status Share,Share_Pct,Fresh Produce,Hold,5.970149253731343
+Department Receipt Status Count,Receipt_Count,Fresh Produce,Hold,12.0
+Department Receipt Status Share,Share_Pct,Home Goods,Settled,80.78817733990148
+Department Receipt Status Count,Receipt_Count,Home Goods,Settled,164.0
+Department Receipt Status Share,Share_Pct,Home Goods,Refunded,10.344827586206897
+Department Receipt Status Count,Receipt_Count,Home Goods,Refunded,21.0
+Department Receipt Status Share,Share_Pct,Home Goods,Voided,5.911330049261084
+Department Receipt Status Count,Receipt_Count,Home Goods,Voided,12.0
+Department Receipt Status Share,Share_Pct,Home Goods,Hold,2.955665024630542
+Department Receipt Status Count,Receipt_Count,Home Goods,Hold,6.0
+Department Receipt Status Share,Share_Pct,Personal Care,Settled,84.5360824742268
+Department Receipt Status Count,Receipt_Count,Personal Care,Settled,164.0
+Department Receipt Status Share,Share_Pct,Personal Care,Refunded,8.24742268041237
+Department Receipt Status Count,Receipt_Count,Personal Care,Refunded,16.0
+Department Receipt Status Share,Share_Pct,Personal Care,Voided,2.0618556701030926
+Department Receipt Status Count,Receipt_Count,Personal Care,Voided,4.0
+Department Receipt Status Share,Share_Pct,Personal Care,Hold,5.154639175257731
+Department Receipt Status Count,Receipt_Count,Personal Care,Hold,10.0
+Refund and Void Loss Audit,Gross_Sales,Loss Category,Refunded Gross Sales,47261.079999999994
+Refund and Void Loss Audit,Gross_Sales,Loss Category,Voided Gross Sales,29404.179999999997
+Refund and Void Loss Audit,Gross_Sales,Loss Category,Combined Refund and Void Gross Sales,76665.26
+Checkout Speed and Cashier Rating,Pearson_Correlation,All Receipts,ALL,-0.6797777140194865
+Checkout Speed Buckets,Mean_Cashier_Rating,<=30s,<=30s,4.6
+Checkout Speed Buckets,Receipt_Count,<=30s,<=30s,184.0
+Checkout Speed Buckets,Mean_Cashier_Rating,31-60s,31-60s,4.39
+Checkout Speed Buckets,Receipt_Count,31-60s,31-60s,506.0
+Checkout Speed Buckets,Mean_Cashier_Rating,61-120s,61-120s,4.15
+Checkout Speed Buckets,Receipt_Count,61-120s,61-120s,252.0
+Checkout Speed Buckets,Mean_Cashier_Rating,>120s,>120s,3.54
+Checkout Speed Buckets,Receipt_Count,>120s,>120s,177.0
+Promo Discount Tier Basket Elasticity,Average_Units_Per_Basket,0% (Full Price),0% (Full Price),2.5155440414507773
+Promo Discount Tier Basket Elasticity,Average_Net_Sales_Per_Basket,0% (Full Price),0% (Full Price),315.49997409326426
+Promo Discount Tier Basket Elasticity,Receipt_Count,0% (Full Price),0% (Full Price),386.0
+Promo Discount Tier Basket Elasticity,Average_Units_Per_Basket,1%-10% (Low),1%-10% (Low),2.6121794871794872
+Promo Discount Tier Basket Elasticity,Average_Net_Sales_Per_Basket,1%-10% (Low),1%-10% (Low),347.03944871794874
+Promo Discount Tier Basket Elasticity,Receipt_Count,1%-10% (Low),1%-10% (Low),312.0
+Promo Discount Tier Basket Elasticity,Average_Units_Per_Basket,11%-20% (Medium),11%-20% (Medium),2.9195402298850577
+Promo Discount Tier Basket Elasticity,Average_Net_Sales_Per_Basket,11%-20% (Medium),11%-20% (Medium),324.16997701149427
+Promo Discount Tier Basket Elasticity,Receipt_Count,11%-20% (Medium),11%-20% (Medium),174.0
+Promo Discount Tier Basket Elasticity,Average_Units_Per_Basket,>20% (Deep),>20% (Deep),2.7857142857142856
+Promo Discount Tier Basket Elasticity,Average_Net_Sales_Per_Basket,>20% (Deep),>20% (Deep),210.35107142857146
+Promo Discount Tier Basket Elasticity,Receipt_Count,>20% (Deep),>20% (Deep),42.0
+Tender Type Adoption,Receipt_Count,UPI,UPI,298.0
+Tender Type Adoption,Net_Sales,UPI,UPI,81907.2245
+Tender Type Adoption,Sales_Share_Pct,UPI,UPI,27.736989562455207
+Tender Type Adoption,ABV,UPI,UPI,274.85645805369126
+Tender Type Adoption,Receipt_Count,Credit Card,Credit Card,222.0
+Tender Type Adoption,Net_Sales,Credit Card,Credit Card,76511.9185
+Tender Type Adoption,Sales_Share_Pct,Credit Card,Credit Card,25.90992794338824
+Tender Type Adoption,ABV,Credit Card,Credit Card,344.64828153153155
+Tender Type Adoption,Receipt_Count,Debit Card,Debit Card,159.0
+Tender Type Adoption,Net_Sales,Debit Card,Debit Card,56989.1325
+Tender Type Adoption,Sales_Share_Pct,Debit Card,Debit Card,19.29874907830477
+Tender Type Adoption,ABV,Debit Card,Debit Card,358.42221698113207
+Tender Type Adoption,Receipt_Count,Store Wallet,Store Wallet,103.0
+Tender Type Adoption,Net_Sales,Store Wallet,Store Wallet,37658.709
+Tender Type Adoption,Sales_Share_Pct,Store Wallet,Store Wallet,12.752711678913478
+Tender Type Adoption,ABV,Store Wallet,Store Wallet,365.6185339805825
+Tender Type Adoption,Receipt_Count,Cash,Cash,103.0
+Tender Type Adoption,Net_Sales,Cash,Cash,31033.865999999998
+Tender Type Adoption,Sales_Share_Pct,Cash,Cash,10.509280745126865
+Tender Type Adoption,ABV,Cash,Cash,301.2996699029126
+Tender Type Adoption,Receipt_Count,Unknown,Unknown,29.0
+Tender Type Adoption,Net_Sales,Unknown,Unknown,11198.7685
+Tender Type Adoption,Sales_Share_Pct,Unknown,Unknown,3.792340991811439
+Tender Type Adoption,ABV,Unknown,Unknown,386.1644310344828
+Tender Share by City,Share_Pct,Mumbai,Cash,11.24
+Tender Share by City,Share_Pct,Pune,Cash,12.03
+Tender Share by City,Share_Pct,Bengaluru,Cash,11.56
+Tender Share by City,Share_Pct,Delhi,Cash,11.18
+Tender Share by City,Share_Pct,Hyderabad,Cash,9.71
+Tender Share by City,Share_Pct,Mumbai,Credit Card,28.29
+Tender Share by City,Share_Pct,Pune,Credit Card,25.95
+Tender Share by City,Share_Pct,Bengaluru,Credit Card,20.89
+Tender Share by City,Share_Pct,Delhi,Credit Card,23.53
+Tender Share by City,Share_Pct,Hyderabad,Credit Card,20.39
+Tender Share by City,Share_Pct,Mumbai,Debit Card,17.83
+Tender Share by City,Share_Pct,Pune,Debit Card,15.82
+Tender Share by City,Share_Pct,Bengaluru,Debit Card,17.78
+Tender Share by City,Share_Pct,Delhi,Debit Card,18.82
+Tender Share by City,Share_Pct,Hyderabad,Debit Card,15.53
+Tender Share by City,Share_Pct,Mumbai,Store Wallet,10.85
+Tender Share by City,Share_Pct,Pune,Store Wallet,10.76
+Tender Share by City,Share_Pct,Bengaluru,Store Wallet,13.33
+Tender Share by City,Share_Pct,Delhi,Store Wallet,9.41
+Tender Share by City,Share_Pct,Hyderabad,Store Wallet,11.65
+Tender Share by City,Share_Pct,Mumbai,UPI,28.68
+Tender Share by City,Share_Pct,Pune,UPI,33.54
+Tender Share by City,Share_Pct,Bengaluru,UPI,33.78
+Tender Share by City,Share_Pct,Delhi,UPI,32.94
+Tender Share by City,Share_Pct,Hyderabad,UPI,37.86
+Tender Share by City,Share_Pct,Mumbai,Unknown,3.1
+Tender Share by City,Share_Pct,Pune,Unknown,1.9
+Tender Share by City,Share_Pct,Bengaluru,Unknown,2.67
+Tender Share by City,Share_Pct,Delhi,Unknown,4.12
+Tender Share by City,Share_Pct,Hyderabad,Unknown,4.85
