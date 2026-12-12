@@ -1,0 +1,7 @@
+Tender_Type,Receipt_Count,Net_Sales,Sales_Share_Pct,ABV
+UPI,298,81907.98,27.74,274.86
+Credit Card,222,76511.49,25.91,344.65
+Debit Card,159,56990.01,19.3,358.43
+Store Wallet,103,37659.41,12.75,365.63
+Cash,103,31034.04,10.51,301.3
+Unknown,29,11198.69,3.79,386.16

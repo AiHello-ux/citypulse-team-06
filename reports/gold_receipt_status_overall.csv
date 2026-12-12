@@ -1,0 +1,5 @@
+Receipt_Status,Receipt_Count,Gross_Sales,Sales_Lost,Share_Pct
+Settled,914,318615.18,0.0,81.68
+Refunded,106,47260.94,47260.94,9.47
+Voided,55,29404.14,29404.14,4.92
+Hold,44,11920.45,0.0,3.93

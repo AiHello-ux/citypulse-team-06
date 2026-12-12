@@ -1,0 +1,6 @@
+Item_SKU,Department,Units_Sold,Net_Sales,Receipt_Count,Avg_Promo_Discount_Pct
+POS-EL-102,Electronics,112,89173.65,48,6.25
+POS-EL-101,Electronics,117,44087.11,44,7.95
+POS-HG-403,Home Goods,173,31497.86,59,5.42
+POS-EL-104,Electronics,130,28319.33,55,7.64
+POS-HG-401,Home Goods,163,20190.32,58,6.47
