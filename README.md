@@ -47,7 +47,7 @@ receipt-status audit (all receipts) and checkout-speed vs cashier-rating
 
 ```text
 city-pulse-pos/
-├── readme.md
+├── README.md
 ├── setup.sh
 ├── requirement.txt
 ├── data/
@@ -97,7 +97,7 @@ python scripts\bi.py
 ```
 
 To rebuild the presentation after a pipeline run:
-`pip install python-pptx && python presentation/build_deck.py`
+`python presentation/build_deck.py` (`python-pptx` is included in `requirement.txt`)
 
 ### CLI flags
 
