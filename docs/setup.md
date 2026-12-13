@@ -93,6 +93,10 @@ Optional presentation rebuild: `python presentation/build_deck.py` (13 slides).
 
 ## Cold-run record
 
-- Author cold run (fresh clone → §5 green): pending measurement, ≤ 10 min target.
+- Author cold run (fresh clone → §5 green): **1m 59s** on 2026-12-13 —
+  fresh `git clone`, new `.venv` (Python 3.14, Windows/PowerShell),
+  `pip install --no-cache-dir -r requirements.txt`, import check, then
+  bronze → silver → gold (`--city ALL`) → bi; topline verified
+  (914 settled receipts, net $295,301.62, 0 nulls).
 - Independent teammate cold run (did not author this guide): pending — please
   log your time and any failed step here or in the PR.
